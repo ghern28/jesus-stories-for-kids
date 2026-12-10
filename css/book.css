@@ -223,6 +223,33 @@ figcaption {
 .verse cite { font-style: normal; color: var(--soft); }
 .prayer { font-style: italic; }
 
+.grownups {
+  margin: 0.85rem 0 0;
+  padding: 0.75rem 0.95rem 0.85rem;
+  background: #e7f0f4;
+  border: 1px solid #c5d6e0;
+  border-left: 4px solid #1b4a60;
+  border-radius: 0.35rem;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.grownups h3 {
+  margin: 0 0 0.3rem;
+  font-family: var(--display);
+  font-size: 0.9rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #1b4a60;
+}
+
+.grownups p {
+  margin: 0;
+  color: var(--soft);
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
 .contents, .keep {
   margin: 0.4rem 0 0;
   padding: 0;
@@ -296,10 +323,11 @@ figcaption {
   h1, h2.chapter { font-size: 26pt; }
   .cover h1 { font-size: 36pt; margin-top: 0.2in; }
   .kicker { font-size: 10.5pt; }
-  body, .prose, .front p, .after dd {
+  body, .prose, .front p, .after dd, .grownups p {
     font-size: 12.25pt;
     line-height: 1.52;
   }
+  .grownups { margin-top: 0.12in; padding: 0.08in 0.12in 0.1in; }
   .dek { font-size: 13.5pt; }
   .say-words { font-size: 16.5pt; }
   figure { margin: 0.12in 0 0.16in; }
