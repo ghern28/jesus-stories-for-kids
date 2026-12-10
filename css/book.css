@@ -1,0 +1,326 @@
+/* Print layout for the storybook. Also readable on screen. */
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/fraunces-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/fraunces-latin-500-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/fraunces-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/fraunces-latin-600-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-latin-400-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-latin-600-normal.woff2") format("woff2");
+}
+
+:root {
+  --ink: #241c16;
+  --soft: #4e4338;
+  --violet: #4c335f;
+  --deep: #3f2a4e;
+  --gold: #6e4e1e;
+  --line: #e4d5c3;
+  --lilac: #f4eaf6;
+  --paper: #fffcf8;
+  --cream: #f7f1e6;
+  --serif: "Source Serif 4", "Palatino Linotype", Palatino, Georgia, serif;
+  --display: "Fraunces", "Palatino Linotype", Palatino, Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+
+html { background: #efe6d8; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  line-height: 1.65;
+  background: #efe6d8;
+}
+
+.screen-note {
+  max-width: 40rem;
+  margin: 1rem auto;
+  padding: 0 1rem;
+  text-align: center;
+  color: var(--soft);
+}
+
+.sheet {
+  max-width: 42rem;
+  margin: 0 auto 1.25rem;
+  padding: 1.6rem 1.4rem 1.8rem;
+  background: white;
+  box-shadow: 0 10px 30px rgba(60, 40, 20, 0.08);
+}
+
+.cover {
+  text-align: center;
+  background: var(--cream);
+}
+
+.kicker {
+  margin: 0 0 0.4rem;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--violet);
+}
+
+h2 {
+  margin: 1.15rem 0 0.45rem;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+  color: #241c16;
+}
+
+h1,
+h2.chapter {
+  margin: 0 0 0.55rem;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 2.6rem;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: #241c16;
+}
+
+.dek {
+  margin: 0 0 1rem;
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  color: var(--soft);
+}
+
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.45rem;
+}
+
+figure { margin: 0.4rem 0 0.8rem; }
+
+figcaption {
+  margin-top: 0.45rem;
+  text-align: center;
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--soft);
+  font-size: 1.05rem;
+}
+
+.cover-line {
+  font-size: 1.15rem;
+  margin: 0.8rem 0 0.4rem;
+}
+
+.cover-love,
+.blessing {
+  color: var(--soft);
+}
+
+.prose p { margin: 0 0 0.75rem; }
+
+.say {
+  margin: 1rem 0;
+  padding: 0.85rem 1rem 1rem;
+  background: var(--lilac);
+  border-top: 3px solid #c6a15b;
+  border-radius: 0.5rem;
+  text-align: center;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.say h3,
+.after h3 {
+  margin: 0 0 0.35rem;
+  font-family: var(--display);
+  font-size: 0.95rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--violet);
+}
+
+.say-words {
+  margin: 0.25rem 0 0;
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.55rem;
+  line-height: 1.3;
+  color: var(--deep);
+}
+
+.after {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: 0.85rem 1rem 0.4rem;
+  background: var(--paper);
+}
+
+.after dl { margin: 0.4rem 0 0; }
+.after div { margin: 0 0 0.7rem; }
+.after dt {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--violet);
+}
+.after dd { margin: 0.15rem 0 0; }
+.verse q { font-style: italic; quotes: "“" "”"; }
+.verse cite { font-style: normal; color: var(--soft); }
+.prayer { font-style: italic; }
+
+.contents, .keep {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contents li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.15rem 1rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ct { font-family: var(--display); font-weight: 600; }
+.cref { color: var(--soft); font-size: 0.95rem; }
+.cs {
+  grid-column: 1 / -1;
+  font-family: var(--display);
+  font-style: italic;
+  color: var(--deep);
+}
+
+.keep li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.25rem;
+  color: var(--deep);
+}
+
+.keep-num {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--gold);
+  min-width: 1.4rem;
+}
+
+.blessing {
+  margin-top: 1.2rem;
+  font-size: 1.15rem;
+}
+
+@page {
+  size: letter;
+}
+
+@media print {
+  html, body { background: white; }
+  .screen-note { display: none !important; }
+  .sheet {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    background: white;
+  }
+  .cover {
+    background: white;
+    text-align: center;
+  }
+  .front, .story, .closing, .toc {
+    break-before: page;
+    page-break-before: always;
+  }
+  h1, h2.chapter { font-size: 26pt; }
+  .cover h1 { font-size: 36pt; margin-top: 0.2in; }
+  .kicker { font-size: 10.5pt; }
+  body, .prose, .front p, .after dd {
+    font-size: 12.25pt;
+    line-height: 1.52;
+  }
+  .dek { font-size: 13.5pt; }
+  .say-words { font-size: 16.5pt; }
+  figure { margin: 0.12in 0 0.16in; }
+  img {
+    width: 100%;
+    height: auto;
+    border-radius: 4pt;
+  }
+  .cover .dek {
+    border-top: 1.5pt solid #c6a15b;
+    display: inline-block;
+    padding-top: 0.12in;
+    margin-top: 0.05in;
+  }
+  figcaption { font-size: 11pt; margin-top: 0.08in; }
+  .prose p { margin: 0 0 0.42em; orphans: 3; widows: 3; }
+  .say { margin: 0.12in 0 0.1in; padding: 0.1in 0.14in 0.12in; }
+  .after { margin-top: 0.1in; padding: 0.1in 0.14in 0.02in; }
+  .after div { margin: 0 0 0.38rem; }
+  .front p { margin: 0 0 0.45em; }
+  .contents li { padding: 0.28rem 0; }
+  .contents li, .keep li { break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+}
